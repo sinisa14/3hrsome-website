@@ -34,7 +34,7 @@ export default function Footer() {
               About
             </a>
             <a
-              href="https://app.dover.com/dover/careers/858f3e07-2623-40cc-a561-dafc4c291312"
+              href="https://3hrsome-2.careers-page.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-white/70 font-medium hover:text-brand-orange transition-colors"

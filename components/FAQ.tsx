@@ -1,7 +1,7 @@
 const faqs = [
   {
     q: "What if the hire doesn't work out?",
-    a: "We replace them — free. If your new hire leaves or doesn't perform within 90 days of their start, we run a replacement search at no additional charge. That's our guarantee on every single placement.",
+    a: "We replace them - free. If your new hire leaves or doesn't perform within 90 days of their start, we run a replacement search at no additional charge. That's our guarantee on every single placement.",
   },
   {
     q: "How do you make sure candidates are actually good?",
@@ -9,11 +9,11 @@ const faqs = [
   },
   {
     q: "How does pricing compare to hiring in the US?",
-    a: "Our fee is 15–20% of the hire's annual salary, paid across 3 milestones. The candidate's salary runs 50–60% below a US equivalent. On a $160K US role, you're paying $65K–$80K total for the year. You pay nothing until you hire.",
+    a: "Our fee is 15-25% of the hire's annual salary, paid across 3 milestones. The candidate's salary runs 50-60% below a US equivalent. On a $160K US role, you're paying $65K-$80K total for the year. You pay nothing until you hire.",
   },
   {
     q: "How fast can you actually deliver?",
-    a: "7 business days from kickoff to shortlist. That's backed by 700+ placements and an active network across Eastern Europe. We're not posting a job ad and waiting — we're sourcing from people we already know.",
+    a: "7 business days from kickoff to shortlist. That’s backed by 700+ placements and an active network across Eastern Europe. We're not posting a job ad and waiting - we're sourcing from people we already know.",
   },
   {
     q: "What roles do you hire for?",
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     q: "What about time zones?",
-    a: "Eastern Europe is UTC+1 to UTC+3. That gives 6–8 hours of overlap with US East Coast business hours. Most of our candidates are experienced working with US teams and async communication.",
+    a: "Eastern Europe is UTC+1 to UTC+3. That gives 6-8 hours of overlap with US East Coast business hours. Most of our candidates are experienced working with US teams and async communication.",
   },
 ];
 
@@ -47,7 +47,7 @@ export default function FAQ() {
                   +
                 </span>
                 <span className="text-[22px] font-semibold text-brand-orange flex-shrink-0 hidden group-open:inline">
-                  −
+                  -
                 </span>
               </summary>
               <p className="pb-5 text-[15px] text-[#555] leading-relaxed">

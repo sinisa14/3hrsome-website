@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { trackCTAClick } from "@/lib/analytics";
 
 export default function Hero() {
   return (
@@ -23,6 +26,7 @@ export default function Hero() {
             href="https://tidycal.com/sinisaj/build-your-team-call"
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackCTAClick("Get Your Shortlist in 7 Days", "hero")}
             className="inline-block bg-brand-orange text-white text-[17px] font-semibold px-9 py-4 rounded-lg hover:bg-brand-orange-hover hover:-translate-y-px transition-all"
           >
             Get Your Shortlist in 7 Days →

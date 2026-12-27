@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { trackCTAClick } from "@/lib/analytics";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -26,7 +27,7 @@ export default function Navbar() {
     { href: "#results", label: "Results" },
     { href: "#about", label: "About" },
     {
-      href: "https://app.dover.com/dover/careers/858f3e07-2623-40cc-a561-dafc4c291312",
+      href: "https://3hrsome-2.careers-page.com/",
       label: "Talent Hub",
       external: true,
     },
@@ -108,6 +109,7 @@ export default function Navbar() {
             href="https://tidycal.com/sinisaj/build-your-team-call"
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackCTAClick("Book a Call", "navbar")}
             className="bg-brand-orange text-white px-5 py-2.5 rounded-md text-sm font-semibold hover:bg-brand-orange-hover transition-colors"
           >
             Book a Call
@@ -157,7 +159,7 @@ export default function Navbar() {
             href="https://tidycal.com/sinisaj/build-your-team-call"
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => setMenuOpen(false)}
+            onClick={() => { trackCTAClick("Book a Call", "navbar-mobile"); setMenuOpen(false); }}
             className="mt-3 bg-brand-orange text-white px-8 py-3.5 rounded-md text-base font-semibold hover:bg-brand-orange-hover transition-colors text-center"
           >
             Book a Call

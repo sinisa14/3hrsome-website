@@ -1,3 +1,7 @@
+"use client";
+
+import { trackCTAClick } from "@/lib/analytics";
+
 const milestones = [
   {
     label: "Milestone 1",
@@ -51,7 +55,7 @@ export default function Pricing() {
           Simple Pricing. No Surprises.
         </h2>
         <p className="text-center text-lg text-[#444] mb-12 leading-relaxed">
-          15–20% of the candidate&apos;s first-year salary. Paid in 3
+          15–25% of the candidate&apos;s first-year salary. Paid in 3
           milestones — not upfront.
         </p>
 
@@ -159,6 +163,7 @@ export default function Pricing() {
             href="https://tidycal.com/sinisaj/build-your-team-call"
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackCTAClick("Get Started — No Risk", "pricing")}
             className="inline-block bg-brand-orange text-white text-[17px] font-semibold px-9 py-4 rounded-lg hover:bg-brand-orange-hover hover:-translate-y-px transition-all"
           >
             Get Started — No Risk →

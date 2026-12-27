@@ -1,3 +1,7 @@
+"use client";
+
+import { trackCTAClick, trackEmailClick } from "@/lib/analytics";
+
 export default function FinalCTA() {
   return (
     <section className="py-20 px-6 bg-brand-blue text-center">
@@ -14,6 +18,7 @@ export default function FinalCTA() {
           href="https://tidycal.com/sinisaj/build-your-team-call"
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => trackCTAClick("Book Your Free Strategy Call", "final-cta")}
           className="inline-block bg-brand-orange text-white text-[17px] font-semibold px-9 py-4 rounded-lg hover:bg-brand-orange-hover hover:-translate-y-px transition-all mb-4"
         >
           Book Your Free Strategy Call →
@@ -23,6 +28,7 @@ export default function FinalCTA() {
           Prefer email?{" "}
           <a
             href="mailto:recruiting@3hrsome.com"
+            onClick={() => trackEmailClick("final-cta")}
             className="text-white underline hover:text-brand-orange transition-colors"
           >
             recruiting@3hrsome.com

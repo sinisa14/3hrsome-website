@@ -44,7 +44,7 @@ export default function HowItWorks() {
 
         <div className="mt-12 bg-brand-gray rounded-[10px] p-6 px-7 text-center text-[15px] text-[#444] leading-relaxed">
           <strong className="text-brand-black">
-            15–20% of annual salary.
+            15–25% of annual salary.
           </strong>{" "}
           Split into 3 payments after your hire starts. No retainer. No upfront
           fees.

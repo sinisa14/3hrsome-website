@@ -6,10 +6,10 @@ import Proof from "@/components/Proof";
 import Pricing from "@/components/Pricing";
 import Founder from "@/components/Founder";
 import FAQ from "@/components/FAQ";
+import Roles from "@/components/Roles";
 import FinalCTA from "@/components/FinalCTA";
 import Footer from "@/components/Footer";
 import StructuredData from "@/components/StructuredData";
-import CookieBanner from "@/components/CookieBanner";
 
 export default function Home() {
   return (
@@ -22,10 +22,10 @@ export default function Home() {
       <Proof />
       <Pricing />
       <Founder />
+      <Roles />
       <FAQ />
       <FinalCTA />
       <Footer />
-      <CookieBanner />
     </>
   );
 }

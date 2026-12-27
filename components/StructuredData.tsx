@@ -8,7 +8,7 @@ export default function StructuredData() {
         name: "What if the hire doesn't work out?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "We replace them — free. If your new hire leaves or doesn't perform within 90 days of their start, we run a replacement search at no additional charge. That's our guarantee on every single placement.",
+          text: "We replace them - free. If your new hire leaves or doesn't perform within 90 days of their start, we run a replacement search at no additional charge. That's our guarantee on every single placement.",
         },
       },
       {
@@ -24,7 +24,7 @@ export default function StructuredData() {
         name: "How does pricing compare to hiring in the US?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Our fee is 15–20% of the hire's annual salary, paid across 3 milestones. The candidate's salary runs 50–60% below a US equivalent. On a $160K US role, you're paying $65K–$80K total for the year. You pay nothing until you hire.",
+          text: "Our fee is 15–25% of the hire’s annual salary, paid across 3 milestones. The candidate's salary runs 50-60% below a US equivalent. On a $160K US role, you're paying $65K-$80K total for the year. You pay nothing until you hire.",
         },
       },
       {
@@ -32,7 +32,7 @@ export default function StructuredData() {
         name: "How fast can you actually deliver?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "7 business days from kickoff to shortlist. That's backed by 700+ placements and an active network across Eastern Europe. We're not posting a job ad and waiting — we're sourcing from people we already know.",
+          text: "7 business days from kickoff to shortlist. That's backed by 700+ placements and an active network across Eastern Europe. We're not posting a job ad and waiting - we're sourcing from people we already know.",
         },
       },
       {
@@ -48,7 +48,7 @@ export default function StructuredData() {
         name: "What about time zones?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Eastern Europe is UTC+1 to UTC+3. That gives 6–8 hours of overlap with US East Coast business hours. Most of our candidates are experienced working with US teams and async communication.",
+          text: "Eastern Europe is UTC+1 to UTC+3. That gives 6-8 hours of overlap with US East Coast business hours. Most of our candidates are experienced working with US teams and async communication.",
         },
       },
     ],

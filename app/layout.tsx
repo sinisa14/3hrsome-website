@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Montserrat, Heebo } from "next/font/google";
 import "./globals.css";
+import CookieBanner from "@/components/CookieBanner";
 
 const montserrat = Montserrat({
   variable: "--font-heading",
@@ -18,6 +19,9 @@ const heebo = Heebo({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://3hrsome.com"),
+  verification: {
+    google: "v720j-EQ-sqanyx-ugMzzI_GdQ4AzVKdKZ7oVBei5AI",
+  },
   title: "3HRsome | Pre-Vetted Remote Talent for US Startups",
   description:
     "We deliver a shortlist of pre-vetted Eastern European professionals in 7 days. You pay nothing until you hire. Every placement backed by a 3-month replacement guarantee.",
@@ -80,7 +84,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${montserrat.variable} ${heebo.variable}`}>
-      <body className="min-h-screen antialiased">{children}</body>
+      <head />
+      <body className="min-h-screen antialiased">
+        {children}
+        <CookieBanner />
+      </body>
     </html>
   );
 }

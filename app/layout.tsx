@@ -54,7 +54,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "3HRsome | Pre-Vetted Remote Talent for US Startups",
     description:
-      "Stop paying $180K for a role that costs $75K. Get a shortlist of pre-vetted Eastern European professionals in 7 days. 3-month replacement guarantee.",
+      "Stop paying $160K for a role that costs $65K. Get a shortlist of pre-vetted Eastern European professionals in 7 days. 3-month replacement guarantee.",
     url: "https://3hrsome.com",
     siteName: "3HRsome",
     images: [
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "3HRsome | Pre-Vetted Remote Talent for US Startups",
     description:
-      "Stop paying $180K for a role that costs $75K. Get a shortlist in 7 days. 3-month replacement guarantee.",
+      "Stop paying $160K for a role that costs $65K. Get a shortlist in 7 days. 3-month replacement guarantee.",
     images: ["https://3hrsome.com/og-image.png"],
   },
 };

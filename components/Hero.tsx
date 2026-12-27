@@ -12,7 +12,7 @@ export default function Hero() {
         </p>
 
         <h1 className="text-4xl md:text-5xl font-extrabold leading-tight text-brand-black mb-5">
-          Stop Paying $180K for a Role That Costs $75K.
+          Stop Paying $160K for a Role That Costs $65K.
         </h1>
 
         <p className="text-lg md:text-xl text-[#444] leading-relaxed mb-9 max-w-[640px] mx-auto">

@@ -48,7 +48,7 @@ export default function StructuredData() {
         name: "What about time zones?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Eastern Europe is UTC+1 to UTC+3. That gives 6-8 hours of overlap with US East Coast business hours. Most of our candidates are experienced working with US teams and async communication.",
+          text: "Eastern Europe is UTC+1 to UTC+3. Candidates adjust their hours to overlap with your US workday. Most of our placements are experienced working with US teams and async communication.",
         },
       },
     ],

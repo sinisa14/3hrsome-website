@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "About 3HRsome | Founder-Led Recruitment for US Startups",
   description:
-    "Meet Sinisa Jungic, founder of 3HRsome. 8 years placing Eastern European talent into US startups. 50+ placements across software, finance, logistics, and operations.",
+    "Meet Sinisa Jungic, founder of 3HRsome. 8 years placing Eastern European talent into US startups. 700+ placements across software, finance, logistics, and operations.",
   alternates: {
     canonical: "https://3hrsome.com/about",
   },
@@ -108,7 +108,7 @@ export default function AboutPage() {
                 </p>
                 <p className="text-[16px] text-[#444] leading-relaxed mb-4">
                   I&apos;ve spent 8 years placing talent from Eastern Europe
-                  into US startups. Over 50 placements across software, finance,
+                  into US startups. Over 700 placements across software, finance,
                   logistics, and operations. Every search gets my direct
                   attention — no handoffs to junior recruiters.
                 </p>

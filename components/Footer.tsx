@@ -4,8 +4,8 @@ export default function Footer() {
       <div className="max-w-[1100px] mx-auto grid grid-cols-1 md:grid-cols-[1fr_auto] gap-8 items-start text-center md:text-left">
         <div>
           <p className="text-[15px] leading-relaxed mb-4 text-white/60">
-            Pre-vetted remote talent for US startups. Eastern Europe&apos;s
-            best, delivered in 7 days.
+            Pre-vetted remote talent from Eastern Europe for US startups and
+            small businesses. Shortlist in 7 days.
           </p>
 
           <div className="flex flex-wrap justify-center md:justify-start gap-5 mb-4">

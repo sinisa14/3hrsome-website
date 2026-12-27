@@ -1,13 +1,13 @@
 const problems = [
   {
     icon: "💸",
-    title: "Your Runway Is Burning",
-    body: "A senior engineer costs $150K–$200K in the US. Add recruiter fees, benefits, and 3 months to find them — and you've spent more on hiring than building.",
+    title: "Payroll Is Eating Your Budget",
+    body: "A senior engineer costs $150K–$200K in the US. Add recruiter fees, benefits, and 3 months to find them, and a big part of the budget is gone before the work starts.",
   },
   {
     icon: "⏱",
     title: "You Don't Have 8 Weeks",
-    body: "The average US hire takes 45 days. You're reviewing 200 CVs, running 15 interviews, and still not sure. Your product roadmap doesn't wait.",
+    body: "The average US hire takes 45 days. You're reviewing 200 CVs, running 15 interviews, and still not sure. Your projects and product roadmap don't wait.",
   },
   {
     icon: "🎯",

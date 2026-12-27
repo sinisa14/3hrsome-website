@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Problem from "@/components/Problem";
+import OffshoreSwitch from "@/components/OffshoreSwitch";
 import HowItWorks from "@/components/HowItWorks";
 import Proof from "@/components/Proof";
 import Pricing from "@/components/Pricing";
@@ -18,6 +19,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Problem />
+      <OffshoreSwitch />
       <HowItWorks />
       <Proof />
       <Pricing />

@@ -4,9 +4,9 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "About 3HRsome | Founder-Led Recruitment for US Startups",
+  title: "About 3HRsome | Founder-Led Recruitment for US Companies",
   description:
-    "Meet Sinisa Jungic, founder of 3HRsome. 8 years placing Eastern European talent into US startups. 700+ placements across software, finance, logistics, and operations.",
+    "Meet Sinisa Jungic, founder of 3HRsome. 8 years placing Eastern European talent into US startups and small businesses. 700+ placements across software, finance, logistics, and operations.",
   alternates: {
     canonical: "https://3hrsome.com/about",
   },
@@ -35,7 +35,7 @@ export default function AboutPage() {
               About 3HRsome
             </h1>
             <p className="text-lg md:text-xl text-[#444] leading-relaxed max-w-[700px] mx-auto">
-              We help US and Western European startups hire pre-vetted remote
+              We help US and Western European startups and small businesses hire pre-vetted remote
               professionals from Eastern Europe. One focus: getting the right
               person in front of you, fast.
             </p>
@@ -50,13 +50,13 @@ export default function AboutPage() {
             </h2>
             <div className="space-y-5 text-[16px] text-[#444] leading-relaxed">
               <p>
-                3HRsome is a recruitment agency built for startups that need to
-                hire fast without burning runway. We source, screen, and deliver
+                3HRsome is a recruitment agency built for startups and small
+                businesses that need good people at a cost that works. We source, screen, and deliver
                 pre-vetted remote talent from Eastern and Southeastern Europe.
               </p>
               <p>
                 Our candidates are English-proficient, technically assessed, and
-                startup-ready before they reach your inbox. You get a shortlist
+                interviewed before they reach your inbox. You get a shortlist
                 of 3–5 candidates in 7 business days.
               </p>
               <p>
@@ -108,7 +108,7 @@ export default function AboutPage() {
                 </p>
                 <p className="text-[16px] text-[#444] leading-relaxed mb-4">
                   I&apos;ve spent 8 years placing talent from Eastern Europe
-                  into US startups. Over 700 placements across software, finance,
+                  into US startups and small businesses. Over 700 placements across software, finance,
                   logistics, and operations. Every search gets my direct
                   attention — no handoffs to junior recruiters.
                 </p>

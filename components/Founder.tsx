@@ -23,7 +23,7 @@ export default function Founder() {
             </p>
             <p className="text-[15px] text-[#444] leading-relaxed mb-4">
               I&apos;ve spent 8 years placing talent from Eastern Europe into US
-              startups. Over 700 placements across software, finance, logistics,
+              startups and small businesses. Over 700 placements across software, finance, logistics,
               and operations. Every search gets my direct attention — no handoffs
               to junior recruiters, no layers between you and results.
             </p>

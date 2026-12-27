@@ -6,9 +6,9 @@ const sectors = [
   { icon: "💻", name: "Software & Tech", desc: "Full-stack, backend, frontend, QA, DevOps, Product" },
   { icon: "📦", name: "Logistics & Operations", desc: "Supply chain, freight, ops management" },
   { icon: "📊", name: "Finance & Accounting", desc: "Controllers, FP&A, bookkeepers, accountants" },
-  { icon: "🏗️", name: "Construction & Architecture", desc: "PMs, BIM specialists, civil engineers" },
+  { icon: "🏗️", name: "Construction & Architecture", desc: "Drafters, estimators, BIM specialists, 3D artists" },
   { icon: "⚡", name: "Renewable Energy", desc: "Solar engineers, energy analysts, sustainability" },
-  { icon: "🤖", name: "AI & Machine Learning", desc: "ML engineers, data scientists, AI researchers" },
+  { icon: "🤖", name: "AI & Machine Learning", desc: "AI engineers, ML engineers, data scientists" },
   { icon: "🔗", name: "Web3 & Blockchain", desc: "Smart contract devs, blockchain engineers" },
   { icon: "🎧", name: "Customer Support", desc: "CS reps, CS leads, QA for support teams" },
 ];

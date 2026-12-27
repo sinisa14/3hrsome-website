@@ -22,9 +22,9 @@ export const metadata: Metadata = {
   verification: {
     google: "v720j-EQ-sqanyx-ugMzzI_GdQ4AzVKdKZ7oVBei5AI",
   },
-  title: "3HRsome | Pre-Vetted Remote Talent for US Startups",
+  title: "3HRsome | Vetted Remote Staff for US Startups & Small Firms",
   description:
-    "We deliver a shortlist of pre-vetted Eastern European professionals in 7 days. You pay nothing until you hire. Every placement backed by a 3-month replacement guarantee.",
+    "For US startups and small businesses: a shortlist of pre-vetted Eastern European professionals in 7 days. You pay nothing until you hire. Every placement backed by a 3-month replacement guarantee.",
   alternates: {
     canonical: "https://3hrsome.com",
   },
@@ -46,13 +46,15 @@ export const metadata: Metadata = {
     "hire remote developers",
     "pre-vetted candidates",
     "US startup hiring",
+    "small business remote staffing",
+    "offshore staffing alternative",
     "Eastern European developers",
     "remote recruitment agency",
     "hire engineers Eastern Europe",
     "cost-effective hiring",
   ],
   openGraph: {
-    title: "3HRsome | Pre-Vetted Remote Talent for US Startups",
+    title: "3HRsome | Vetted Remote Staff for US Startups & Small Firms",
     description:
       "Stop paying $160K for a role that costs $65K. Get a shortlist of pre-vetted Eastern European professionals in 7 days. 3-month replacement guarantee.",
     url: "https://3hrsome.com",
@@ -62,7 +64,7 @@ export const metadata: Metadata = {
         url: "https://3hrsome.com/og-image.png",
         width: 1200,
         height: 630,
-        alt: "3HRsome | Pre-Vetted Remote Talent for US Startups",
+        alt: "3HRsome | Vetted Remote Staff for US Startups & Small Firms",
       },
     ],
     locale: "en_US",
@@ -70,7 +72,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "3HRsome | Pre-Vetted Remote Talent for US Startups",
+    title: "3HRsome | Vetted Remote Staff for US Startups & Small Firms",
     description:
       "Stop paying $160K for a role that costs $65K. Get a shortlist in 7 days. 3-month replacement guarantee.",
     images: ["https://3hrsome.com/og-image.png"],

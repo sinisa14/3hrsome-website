@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: "What roles do you hire for?",
-    a: "Software engineers, DevOps, QA, finance controllers, FP&A, operations leads, supply chain, customer support, BIM specialists, ML engineers, and more. If the role can be done remotely, we probably hire for it.",
+    a: "Software engineers, DevOps, QA, finance controllers, FP&A, operations leads, supply chain, customer support, BIM specialists, drafters, estimators, 3D artists, AI engineers, and more. If the role can be done remotely, we probably hire for it.",
   },
   {
     q: "What about time zones?",

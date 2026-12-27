@@ -40,7 +40,7 @@ export default function StructuredData() {
         name: "What roles do you hire for?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Software engineers, DevOps, QA, finance controllers, FP&A, operations leads, supply chain, customer support, BIM specialists, ML engineers, and more. If the role can be done remotely, we probably hire for it.",
+          text: "Software engineers, DevOps, QA, finance controllers, FP&A, operations leads, supply chain, customer support, BIM specialists, drafters, estimators, 3D artists, AI engineers, and more. If the role can be done remotely, we probably hire for it.",
         },
       },
       {
@@ -61,7 +61,7 @@ export default function StructuredData() {
     url: "https://3hrsome.com",
     logo: "https://3hrsome.com/images/3hrsome-logo.png",
     description:
-      "Pre-vetted remote talent from Eastern Europe for US startups. Delivered in 7 days.",
+      "Pre-vetted remote talent from Eastern Europe for US startups and small businesses. Shortlist in 7 days.",
     founder: {
       "@type": "Person",
       name: "Sinisa Jungic",

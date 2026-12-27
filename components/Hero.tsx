@@ -16,8 +16,9 @@ export default function Hero() {
         </h1>
 
         <p className="text-lg md:text-xl text-[#444] leading-relaxed mb-9 max-w-[640px] mx-auto">
-          We deliver a shortlist of pre-vetted Eastern European professionals in
-          7 days. You pay nothing until you hire. Every placement backed by a
+          For US startups and small businesses. We deliver a shortlist of
+          pre-vetted Eastern European professionals in 7 days. You pay nothing
+          until you hire. Every placement backed by a
           3-month replacement guarantee.
         </p>
 
@@ -46,7 +47,7 @@ export default function Hero() {
         {/* Client Logos */}
         <div className="mt-12 text-center">
           <p className="text-xs font-medium text-[#999] uppercase tracking-[1.5px] mb-5">
-            Trusted by founders at
+            Trusted by teams at
           </p>
           <div className="flex items-center justify-center gap-10 flex-wrap">
             <Image
